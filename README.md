@@ -122,6 +122,7 @@ A compact, engineering-oriented body of work on **how packets actually behave** 
 | 02 | Three-Point Capture | TTL decay, path delay and payload recovery across sender → router → receiver | TTL **64 → 64 → 63**; SYN gap **20.09 ms** vs 20 ms configured; five-line message recovered from TCP payload | [Report](SKILL/CN-Skill-2.pdf) · tshark + mtr + Wireshark |
 | 03 | Queueing Curve & Little's Law | TBF bottleneck, knee point, buffer limits and `L = λ × W` | Knee at **5 Mbps**; loaded RTT **86.6–101 ms**; `L = 50.87 pkts` vs measured backlog **50.4 pkts** | [Report](SKILL/CN-Skill-3.pdf) · iperf3 + tc + Wireshark |
 | 04 | Percentiles, BDP & Buffer Analysis | RTT distribution, iperf3 throughput and bandwidth-delay product | Mean **20.408 ms**, p95 **20.800 ms**, p99 **20.901 ms**; **96.11 / 96.57 Mbps**; BDP **≈245 KB** mean, **≈250 KB** p95 | [Report](SKILL/CN-Skill-4.pdf) · ping + iperf3 + Wireshark |
+| 10 | TCP RTO, RTT & Loss Recovery | RFC 6298 SRTT/RTTVAR/RTO, Karn backoff and user-space TCP over TUN | RTO **1000 → 300 → 295 → 286.875 ms**, backoff **573.75 / 1147.5 ms**; live loss recovery **200 → 400 ms** and **2000 ms** first-drop backoff | [Report](SKILL/CN-Skill-10.pdf) · rto.c + tcp10.c + nc |
 
 ---
 
