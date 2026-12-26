@@ -123,6 +123,7 @@ A compact, engineering-oriented body of work on **how packets actually behave** 
 | 03 | Queueing Curve & Little's Law | TBF bottleneck, knee point, buffer limits and `L = λ × W` | Knee at **5 Mbps**; loaded RTT **86.6–101 ms**; `L = 50.87 pkts` vs measured backlog **50.4 pkts** | [Report](SKILL/CN-Skill-3.pdf) · iperf3 + tc + Wireshark |
 | 04 | Percentiles, BDP & Buffer Analysis | RTT distribution, iperf3 throughput and bandwidth-delay product | Mean **20.408 ms**, p95 **20.800 ms**, p99 **20.901 ms**; **96.11 / 96.57 Mbps**; BDP **≈245 KB** mean, **≈250 KB** p95 | [Report](SKILL/CN-Skill-4.pdf) · ping + iperf3 + Wireshark |
 | 10 | TCP RTO, RTT & Loss Recovery | RFC 6298 SRTT/RTTVAR/RTO, Karn backoff and user-space TCP over TUN | RTO **1000 → 300 → 295 → 286.875 ms**, backoff **573.75 / 1147.5 ms**; live loss recovery **200 → 400 ms** and **2000 ms** first-drop backoff | [Report](SKILL/CN-Skill-10.pdf) · rto.c + tcp10.c + nc |
+| 11 | Slow Start, AIMD & Buffer Sizing | TCP handshake/windowing, bottleneck policing and congestion drops in Packet Tracer | Ping to 192.168.2.10: replies **bytes=32 TTL=126** (2/4 received); SYN/SYN-ACK/ACK observed; **8 kbps / 1500 B** policer on R0 G0/1 dropped excess traffic | [Report](SKILL/CN-Skill-11.pdf) · Cisco Packet Tracer |
 
 ---
 
